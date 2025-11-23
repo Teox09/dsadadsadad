@@ -1,0 +1,49 @@
+{
+  "token": "",
+  "prefix": "!",
+  "ownerID": "",
+  "roles": [
+    { 
+      "label": "JavaScript", 
+      "value": "js_role", 
+      "description": "Node.js, React, Vue geliştiricileri için", 
+      "emoji": "🟨", 
+      "color": "#F7DF1E" 
+    },
+    { 
+      "label": "Python", 
+      "value": "py_role", 
+      "description": "Discord.py, Django, AI geliştiricileri için", 
+      "emoji": "🐍", 
+      "color": "#306998" 
+    },
+    { 
+      "label": "C# / .NET", 
+      "value": "csharp_role", 
+      "description": "Unity, .NET Core geliştiricileri için", 
+      "emoji": "💜", 
+      "color": "#A179DC" 
+    },
+    { 
+      "label": "Java", 
+      "value": "java_role", 
+      "description": "Spring, Minecraft Plugin geliştiricileri için", 
+      "emoji": "☕", 
+      "color": "#E76F00" 
+    },
+    { 
+      "label": "HTML/CSS", 
+      "value": "web_role", 
+      "description": "Frontend geliştiricileri için", 
+      "emoji": "🌐", 
+      "color": "#E34F26" 
+    },
+    { 
+      "label": "C++", 
+      "value": "cpp_role", 
+      "description": "Sistem programlama ve Oyun motorları", 
+      "emoji": "🔵", 
+      "color": "#00599C" 
+    }
+  ]
+}

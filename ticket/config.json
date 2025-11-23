@@ -1,0 +1,10 @@
+{
+  "token": "",
+  "prefix": "!",
+  
+  "ticketAyarlari": {
+    "ticketKategorisi": "",
+    "yetkiliRolID": "",
+    "logKanalID": ""
+  }
+}
